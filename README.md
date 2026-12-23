@@ -15,7 +15,7 @@
 
 ![](img/macOS.jpg)
 
-### 🛠️Tool
+### 🛠️ Tool
 
 - [Skim](https://skim-app.sourceforge.io/) to read PDF.
 - [CleanMyMac](https://cleanmymac.com/) to clean my mac.
@@ -32,17 +32,16 @@
 - [Todesk](https://todesk.com/) to control remote computers.
 - [Grammarly Desktop](https://www.grammarly.com/desktop) to inspect grammar.
 
-### 🎬Media
+### 🎬 Media
 
-- [Elemedia Player](https://www.elmedia-video-player.com/) to play video files.
 - [IINA](https://iina.io/) to play video files.
 
-### 👥Social
+### 👥 Social
 
 - [Telegram](https://telegram.org/), [Discord](https://discord.com/), [Signal](https://signal.org/), [Whatsapp](https://www.whatsapp.com/), [Wechat](https://weixin.qq.com/), [Element](https://element.io/) to send and receive messages.
 - [Maipo](https://apps.apple.com/cn/app/maipo-for-%E5%BE%AE%E5%8D%9A/id789066512) to read and post Weibo feeds.
 
-### 📝Editor
+### 📝 Editor
 
 - [Typora](https://typora.io/) to edit markdown files.
 - [PDFgear](https://www.pdfgear.com/) to edit PDF.
@@ -50,7 +49,7 @@
 - [Capcut](https://www.capcut.com/) to edit videos.
 - [Plain Text Editor](https://sindresorhus.com/plain-text-editor/) to edit plain text files.
 
-### 💻Dev
+### 💻 Dev
 
 - [Ghostty](https://ghostty.org/) as terminal emulator.
   - Colors: [Monokai Soda](https://github.com/mbadolato/iTerm2-Color-Schemes/blob/master/iterm-dynamic-colors/Monokai%20Soda.sh)
@@ -66,26 +65,30 @@
 ### ⚙️Utility
 
 - [Raycast](https://www.raycast.com/) to launch apps and commands.
-
 - [1Password](https://1password.com/) to keep all passwords and secret info.
 - [Xnip](https://xnipapp.com/) for quick editing of screenshots/screencasts.
 - [Clash Verge](https://github.com/clash-verge-rev/clash-verge-rev) for full Internet access.
 - [AltTab](https://alt-tab-macos.netlify.app/) to switch between windows.
 - [Bartender](https://www.macbartender.com/) to organize menu bar icons.
 - [Swish](https://highlyopinionated.co/swish/) to enhance gesture control.
-- [Magnet](https://magnet.crowdcafe.com/) to manage windows.
 - [Amphetamine](https://apps.apple.com/us/app/amphetamine/id937984704) to keep mac awake.
 - [The Unarchiver](https://theunarchiver.com/) to unzip compressed files.
 - [Popclip](https://www.popclip.app/) to conduct instant text actions.
 - [Dropshelf](https://pilotmoon.com/dropshelf/) for temporary storage.
 - [Mac Mouse Fix](https://macmousefix.com/) for mouse configurations.
+- [BetterDisplay](https://betterdisplay.pro/) to control mutipul display brightness and resolution.
 - [Step Two](https://steptwo.app/) for backup 2FA.
-- [MonitorControl](https://monitorcontrol.app/) to control mutipul display brightness.
-- [EasyRes](http://easyresapp.com/) for fast resolution switch.
 - [Input Source Pro](https://inputsource.pro/) to automatically switch input sources.
 - [Quitter](https://marco.org/apps#quitter) to quit inactive apps.
-- [Folder Peek](https://sindresorhus.com/folder-peek) for quick folder access.
 - [QLMarkdown](https://github.com/sbarex/QLMarkdown) to preview markdown files with Quicklook.
+
+### 🗑️ Deprecated
+
+- [Elemedia Player](https://www.elmedia-video-player.com/) to play video files.
+- [Folder Peek](https://sindresorhus.com/folder-peek) for quick folder access.
+- [Magnet](https://magnet.crowdcafe.com/) to manage windows.
+- [MonitorControl](https://monitorcontrol.app/) to control mutipul display brightness.
+- [EasyRes](http://easyresapp.com/) for fast resolution switch.
 
 
 
